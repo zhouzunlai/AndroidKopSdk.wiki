@@ -22,26 +22,26 @@ appsecret　　　　　&nbsp;String
 
 Appkey和渠道设置
 
-Meta-Data　　　　　　　 　　&nbsp;类型　　　　　　　 　　　　　　　用途　　　　　 　　　　　　　        　      　　&nbsp;必选
+Meta-Data　　　　　　　 　　&nbsp;类型　　　　　　　 　　　　　　　用途
 
-com.cston.app.APP_Id　 　　　&nbsp;String　 　　　平台提供给每个app的appid，用来对用户进行唯一认证　 　　    　√
+com.cston.app.APP_Id　 　　　&nbsp;String　 　　　平台提供给每个app的appid，用来对用户进行唯一认证
   
-com.cston.app.APP_SECRET　　String　 　　　平台提供给每个app的appsecret，用来对用户进行唯一认证　 　  &nbsp;  √
+com.cston.app.APP_SECRET　　String　 　　　平台提供给每个app的appsecret，用来对用户进行唯一认证
 
 #### 权限设置
 
-需要的权限　　　　　 　　　　　　　        　      　  　　  　　  　　　　　　用途　 　　　　　　　        　      　　     　　　　　　 　      　 　      　 　　　必选
+需要的权限　　　　　 　　　　　　　        　      　  　用途
 
-INTERNET　　　　　　        　      　  　  　 　 　允许应用程序联网，以便向我们的服务器端发送数据　　 　　        　      　 　      　 　      　 　      　 　      　 　      &nbsp;√
+INTERNET　　　　　　        　      　  　  允许应用程序联网，以便向我们的服务器端发送数据
 
-READ_PHONE_STATE	获取用户手机的IMEI，用来唯一的标识用户。(运行在平板上的应用会读取mac地址作为用户的唯一标识)	  √
+READ_PHONE_STATE　　　　　&nbsp;获取用户手机的IMEI，用来唯一的标识用户。
 
-ACCESS_NETWORK_STATE　　&nbsp;&nbsp;&nbsp;获取设备的网络状态	　　 　　　 　 　　　 　　　 　　　 　　　 　　　 　　        　      　 　      　 　      　 　      　　&nbsp;√
+ACCESS_NETWORK_STATE　　&nbsp;&nbsp;&nbsp;获取设备的网络状态
 
-ACCESS_WIFI_STATE　　　　　&nbsp;&nbsp;获取设备的WIFI网络状态	　　 　　　 　 　　　 　　　 　　　 　　　 　　　 　　        　      　 　      　 　      　 　      &nbsp;√
+ACCESS_WIFI_STATE　　　　　&nbsp;&nbsp;获取设备的WIFI网络状态
 
-WRITE_EXTERNAL_STORAGE　　获取SD卡信息　　 　　　 　 　　　 　　　 　　　 　　　 　　　 　　        　      　 　      　 　      　 　      　 　      　 　      &nbsp;√
+WRITE_EXTERNAL_STORAGE　　获取SD卡信息
 
-CHANGE_NETWORK_STATE　　&nbsp;&nbsp;获取设备的网络状态	　　 　　　 　 　　　 　　　 　　　 　　　 　　　 　　        　      　 　      　 　      　 　      　　&nbsp;√
+CHANGE_NETWORK_STATE　　&nbsp;&nbsp;获取设备的网络状态
 
 
