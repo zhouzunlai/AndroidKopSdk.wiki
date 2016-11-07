@@ -1,5 +1,5 @@
-1开始嵌入SDK
-安装和部署
+1开始嵌入SDK</br>
+安装和部署</br>
 欢迎使用思建科技Android开发平台SDK，您可以按照下面6步开始SDK的部署。
 Step 1 获取AppKey
 开发者通过开放平台注册app信息，并获取appid,以及appsecret[点此注册](http://open.kartor.cn/)
