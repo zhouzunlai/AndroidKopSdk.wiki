@@ -44,4 +44,19 @@ WRITE_EXTERNAL_STORAGE　　获取SD卡信息
 
 CHANGE_NETWORK_STATE　　&nbsp;&nbsp;获取设备的网络状态
 
+该Manifest文件可参照下载demo中的Manifest文件。由于此项目使用了百度地图进行地图界面展示，在cstonlibray已集成了百度地图SDK，开发者的项目中存在百度地图sdk，可以直接使用项目中提供的百度地图sdk，也可以删除cstonlibray中jnilibs目录下的百度地图相应jar包和so文件，并将cstonlibray中的相关类复制到自己的工程中使用。建议直接使用module：cstonlibray中提供的百度地图sdk，并添加相应依赖！
+
+#### Step 4 在代码中初始化SDK
+
+        SDKInitializer.initialize(this);//初始化百度地图SDK
+        Cston.Auth.init(this);//初始化CstSdk
+        ImageLoader.getInstance().init(config.build());
+
+由于module中使用了第三方图片加载框架，在application中您也需要初始化该框架，同时初始化百度地图sdk。
+
+## 2 基于SDK数据访问
+
+SDK数据访问接口文档详见：&nbsp;[SDK接口文档](http://open.kartor.cn/page/devdoc.html?page=9)
+
+
 
