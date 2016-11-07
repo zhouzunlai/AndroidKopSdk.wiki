@@ -22,11 +22,11 @@ appsecret　　　　　&nbsp;String
 
 Appkey和渠道设置
 
-Meta-Data　　　　　　　 　　&nbsp;类型　　　　　　　 　　　　　　　用途
+Meta-Data　　　　　　　 　&nbsp;类型　　　　　　　 　用途
 
-com.cston.app.APP_Id　 　　　&nbsp;String　 　　　平台提供给每个app的appid，用来对用户进行唯一认证
+com.cston.app.APP_Id　 　　&nbsp;String　 平台提供给每个app的appid，用来对用户进行唯一认证
   
-com.cston.app.APP_SECRET　　String　 　　　平台提供给每个app的appsecret，用来对用户进行唯一认证
+com.cston.app.APP_SECRET　String　 平台提供给每个app的appsecret，用来对用户进行唯一认证
 
 #### 权限设置
 
